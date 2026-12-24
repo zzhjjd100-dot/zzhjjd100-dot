@@ -14,7 +14,7 @@
 - [mcp-plugins](https://github.com/zzhjjd100-dot/mcp-plugins)：给个人助理 Agent 用的精简 MCP 插件（纯 Python 标准库、零依赖）
   - [agent-memory-lite](https://github.com/zzhjjd100-dot/agent-memory-lite)：本地长期记忆，记录会过期的信息
   - [spanpaw-lite](https://github.com/zzhjjd100-dot/spanpaw-lite)：只读本地文件 / Office / ZIP 的读取与搜索
-  - [signal-brief-lite](https://github.com/zzhjjd100-dot/signal-brief-lite)：RSS 去重汇总成 Markdown 早报
+  - [signal-brief-lite](https://github.com/zzhjjd100-dot/signal-brief-lite)：RSS 去重汇总成 Markdown 早报，支持每日热点榜、话题追踪
   - [plancraft-lite](https://github.com/zzhjjd100-dot/plancraft-lite)：本地任务依赖和排期
   - [caldav-lite](https://github.com/zzhjjd100-dot/caldav-lite)：只读日历 / 任务（ICS 与 CalDAV）
   - [garmin-lite](https://github.com/zzhjjd100-dot/garmin-lite)：本地 Garmin 健康数据的读取与汇总
