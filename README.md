@@ -18,3 +18,4 @@
   - [plancraft-lite](https://github.com/zzhjjd100-dot/plancraft-lite)：本地任务依赖和排期
   - [caldav-lite](https://github.com/zzhjjd100-dot/caldav-lite)：只读日历 / 任务（ICS 与 CalDAV）
   - [garmin-lite](https://github.com/zzhjjd100-dot/garmin-lite)：本地 Garmin 健康数据的读取与汇总
+  - [video-lite](https://github.com/zzhjjd100-dot/video-lite)：本机手机视频处理：读取信息、裁剪、拼接、竖屏裁切、抽帧拼图、压缩、抽换音轨
