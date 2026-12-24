@@ -11,7 +11,7 @@
 ## 其他项目
 
 - [little-fun](https://github.com/zzhjjd100-dot/little-fun)：黄仁勋同人小游戏，[在线试玩](https://zzhjjd100-dot.github.io/little-fun/)
-- [mcp-plugins](https://github.com/zzhjjd100-dot/mcp-plugins)：给个人助理 Agent 用的精简 MCP 插件（纯 Python 标准库、零依赖）
+- [mcp-plugins](https://github.com/zzhjjd100-dot/mcp-plugins)：给个人助理 Agent 用的精简 MCP 插件（零第三方依赖）
   - [agent-memory-lite](https://github.com/zzhjjd100-dot/agent-memory-lite)：本地长期记忆，记录会过期的信息
   - [spanpaw-lite](https://github.com/zzhjjd100-dot/spanpaw-lite)：只读本地文件 / Office / ZIP 的读取与搜索
   - [signal-brief-lite](https://github.com/zzhjjd100-dot/signal-brief-lite)：RSS 去重汇总成 Markdown 早报，支持每日热点榜、话题追踪
